@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landlord Portal — MyRoomie</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+<body style="background:#F1ECF9">
+  <header style="padding:18px 28px;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line)">
+    <div style="display:flex;align-items:center;gap:12px"><div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#E8C77A);display:flex;align-items:center;justify-content:center;color:white;font-weight:800">LL</div><strong>MyRoomie for Landlords</strong></div>
+    <div style="display:flex;gap:12px"><a href="/html/home.html" class="btn-ghost">Home</a><a href="/html/user.html" class="btn-primary">Join as Tenant</a></div>
+  </header>
+  
+  <main style="max-width:1300px;margin:0 auto;padding:36px 28px">
+    <section style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:40px;align-items:center">
+      <div>
+        <h1 style="font-size:36px;margin:0 0 12px">Grow Your Rental Business</h1>
+        <p style="color:var(--ink-soft);font-size:16px;line-height:1.7;margin:0 0 24px">List your properties, find verified tenants, manage applications, and grow revenue with MyRoomie's landlord platform.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#" class="btn-primary" style="padding:14px 28px;text-decoration:none;border:none;cursor:pointer">Start Listing</a>
+          <a href="#" class="btn-ghost" style="padding:14px 28px;text-decoration:none;border:none;cursor:pointer">View Demo</a>
+        </div>
+      </div>
+      <div style="background:linear-gradient(135deg,var(--gold),#E8C77A);border-radius:18px;height:300px;display:flex;align-items:center;justify-content:center;color:white;font-size:14px;box-shadow:0 20px 50px -20px rgba(36,23,53,.3)">Dashboard Preview Image</div>
+    </section>
+
+    <section style="margin-bottom:40px">
+      <h2 style="font-size:24px;margin:0 0 20px">List Your Property</h2>
+      <div class="card" style="padding:32px;border-radius:18px">
+        <form style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+          <div class="field"><label>Property Title</label><input placeholder="e.g., Luxury 3-Bed Apartment" style="padding:12px 14px;border-radius:12px"></div>
+          <div class="field"><label>Location</label><input placeholder="City, Area" style="padding:12px 14px;border-radius:12px"></div>
+          <div class="field"><label>Type</label><select style="padding:12px 14px;border-radius:12px"><option>Studio</option><option>1-Bed</option><option>2-Bed</option><option>3-Bed</option><option>Apartment</option></select></div>
+          <div class="field"><label>Yearly Rent (₦)</label><input placeholder="e.g., 2,400,000" style="padding:12px 14px;border-radius:12px"></div>
+          <div class="field" style="grid-column:1/-1"><label>Description</label><textarea placeholder="Describe your property..." style="padding:12px 14px;border-radius:12px;min-height:100px"></textarea></div>
+          <div style="grid-column:1/-1;display:flex;gap:12px">
+            <button type="button" class="btn-primary" style="padding:14px 28px;border-radius:12px;border:none;cursor:pointer">List Property</button>
+            <button type="button" class="btn-ghost" style="padding:14px 28px;border-radius:12px;border:none;cursor:pointer">Save Draft</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="font-size:24px;margin:0 0 20px">Tenant Matching</h2>
+      <div class="grid-2" style="gap:20px">
+        <div class="card" style="padding:20px;border-radius:16px;transition:.2s" onmouseover="this.style.boxShadow='0 15px 40px -10px rgba(108,63,197,.2)'" onmouseout="this.style.boxShadow=''">
+          <div style="display:flex;gap:12px;align-items:start;margin-bottom:14px">
+            <div style="width:56px;height:56px;border-radius:999px;background:linear-gradient(135deg,var(--violet),var(--gold));display:flex;align-items:center;justify-content:center;color:white;font-weight:800">SM</div>
+            <div style="flex:1">
+              <h3 style="margin:0 0 4px;font-size:16px">Samuel O.</h3>
+              <div style="font-size:12px;color:var(--ink-soft)">Software Engineer • 27</div>
+            </div>
+            <div class="badge badge-success">88%</div>
+          </div>
+          <p style="color:var(--ink-soft);font-size:13px;margin:0 0 12px;line-height:1.5">Non-smoker, remote worker, looking for quiet 2-bed apartment in central location.</p>
+          <div style="display:flex;gap:8px">
+            <button class="btn-ghost" style="flex:1;padding:10px;font-size:12px;border-radius:10px;border:none;cursor:pointer">View Profile</button>
+            <button class="btn-primary" style="flex:1;padding:10px;font-size:12px;border-radius:10px;border:none;cursor:pointer">Connect</button>
+          </div>
+        </div>
+
+        <div class="card" style="padding:20px;border-radius:16px;transition:.2s" onmouseover="this.style.boxShadow='0 15px 40px -10px rgba(108,63,197,.2)'" onmouseout="this.style.boxShadow=''">
+          <div style="display:flex;gap:12px;align-items:start;margin-bottom:14px">
+            <div style="width:56px;height:56px;border-radius:999px;background:linear-gradient(135deg,#6C3FC5,#C4923B);display:flex;align-items:center;justify-content:center;color:white;font-weight:800">AC</div>
+            <div style="flex:1">
+              <h3 style="margin:0 0 4px;font-size:16px">Ada C.</h3>
+              <div style="font-size:12px;color:var(--ink-soft)">Product Designer • 28</div>
+            </div>
+            <div class="badge badge-success">82%</div>
+          </div>
+          <p style="color:var(--ink-soft);font-size:13px;margin:0 0 12px;line-height:1.5">Organized tenant, verified background check, looking for 3-bed with balcony.</p>
+          <div style="display:flex;gap:8px">
+            <button class="btn-ghost" style="flex:1;padding:10px;font-size:12px;border-radius:10px;border:none;cursor:pointer">View Profile</button>
+            <button class="btn-primary" style="flex:1;padding:10px;font-size:12px;border-radius:10px;border:none;cursor:pointer">Connect</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer style="padding:32px 28px;text-align:center;color:var(--ink-soft);font-size:13px;border-top:1px solid var(--line);background:white;margin-top:40px">
+    <p style="margin:0">© 2026 MyRoomie Landlord Portal — Grow your rental business with confidence</p>
+  </footer>
+</body>
+</html>

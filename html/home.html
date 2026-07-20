@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — MyRoomie</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+<body style="background:#F1ECF9">
+  <header style="padding:18px 28px;display:flex;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line)">
+    <div style="display:flex;align-items:center;gap:12px"><div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--violet),var(--plum));display:flex;align-items:center;justify-content:center;color:white;font-weight:800">MR</div><strong>MyRoomie</strong></div>
+    <div style="display:flex;gap:12px"><a href="/html/welcome.html" class="btn-ghost">Back</a><a href="/html/user.html" class="btn-primary">Sign Up</a></div>
+  </header>
+  <main style="max-width:1300px;margin:0 auto;padding:36px 28px">
+    <h1 style="font-size:36px;margin:0 0 24px">Discover Your Next Home</h1>
+    
+    <section style="display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-bottom:40px">
+      <div>
+        <div class="card" style="padding:0;overflow:hidden;margin-bottom:24px;box-shadow:0 10px 30px -10px rgba(36,23,53,.2)">
+          <div style="height:280px;background:linear-gradient(135deg,#C4923B 0%,#E8C77A 100%);display:flex;align-items:center;justify-content:center;font-size:14px;color:white">Featured Property Image</div>
+          <div style="padding:20px">
+            <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:12px">
+              <div>
+                <h3 style="margin:0 0 4px;font-size:20px">Luxury 3-Bed Apartment</h3>
+                <div style="display:flex;align-items:center;gap:4px;color:var(--ink-soft);font-size:13px"><i data-lucide="map-pin" style="width:14px;height:14px"></i>Victoria Island, Lagos</div>
+              </div>
+              <div class="badge badge-gold">Featured</div>
+            </div>
+            <div class="mono" style="font-size:18px;font-weight:700;color:var(--violet);margin-bottom:12px">₦2,400,000<span style="font-size:12px;color:var(--ink-soft)">/year</span></div>
+            <p style="color:var(--ink-soft);font-size:13px;line-height:1.6;margin-bottom:12px">Spacious, fully-furnished apartment with modern amenities, 24/7 power, and secure parking.</p>
+            <div style="display:flex;gap:12px;margin-bottom:14px">
+              <div style="display:flex;align-items:center;gap:4px;font-size:12px"><i data-lucide="bed" style="width:14px;height:14px"></i>3 Beds</div>
+              <div style="display:flex;align-items:center;gap:4px;font-size:12px"><i data-lucide="bath" style="width:14px;height:14px"></i>2 Baths</div>
+              <div style="display:flex;align-items:center;gap:4px;font-size:12px"><i data-lucide="car" style="width:14px;height:14px"></i>Parking</div>
+            </div>
+            <div style="display:flex;gap:10px">
+              <button class="btn-primary" style="flex:1;padding:12px;font-size:13px;border:none;border-radius:10px;cursor:pointer">View Details</button>
+              <button class="btn-ghost" style="flex:1;padding:12px;font-size:13px;border:none;border-radius:10px;cursor:pointer">Save Listing</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-bottom:24px">
+          <h2 style="font-size:18px;margin:0 0 14px">Top Roommate Matches</h2>
+          <div class="grid-2" style="gap:14px">
+            <div class="card" style="padding:16px;text-align:center;transition:.2s" onmouseover="this.style.boxShadow='0 10px 30px -10px rgba(36,23,53,.2)'" onmouseout="this.style.boxShadow=''">
+              <div style="width:64px;height:64px;border-radius:999px;background:linear-gradient(135deg,var(--violet),var(--gold));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;margin:0 auto 10px">AC</div>
+              <div style="font-weight:700;font-size:14px">Ada, 28</div>
+              <div style="font-size:12px;color:var(--ink-soft);margin:4px 0 8px">Product Designer</div>
+              <div class="badge badge-success" style="justify-content:center;width:100%">92% Compatible</div>
+            </div>
+            <div class="card" style="padding:16px;text-align:center;transition:.2s" onmouseover="this.style.boxShadow='0 10px 30px -10px rgba(36,23,53,.2)'" onmouseout="this.style.boxShadow=''">
+              <div style="width:64px;height:64px;border-radius:999px;background:linear-gradient(135deg,#6C3FC5,#C4923B);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;margin:0 auto 10px">SM</div>
+              <div style="font-weight:700;font-size:14px">Samuel, 27</div>
+              <div style="font-size:12px;color:var(--ink-soft);margin:4px 0 8px">Software Engineer</div>
+              <div class="badge badge-success" style="justify-content:center;width:100%">88% Compatible</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside>
+        <div class="card" style="padding:20px;margin-bottom:16px;background:linear-gradient(135deg,var(--plum),var(--violet-deep));color:white;border:none">
+          <h3 style="margin:0 0 10px;font-size:16px">Quick Match Quiz</h3>
+          <p style="font-size:12px;margin:0 0 12px;color:rgba(255,255,255,.9)">Answer 5 questions to get personalized roommate suggestions.</p>
+          <a href="/html/user.html" class="btn-primary" style="display:block;width:100%;text-align:center;padding:10px;background:white;color:var(--violet);border:none;text-decoration:none;font-weight:700;border-radius:12px">Start Quiz</a>
+        </div>
+        
+        <div class="card" style="padding:20px;margin-bottom:16px">
+          <h4 style="margin:0 0 12px;font-size:14px;font-weight:700">Popular Categories</h4>
+          <div style="display:flex;flex-wrap:wrap;gap:8px">
+            <button class="badge badge-violet" style="border:none;cursor:pointer">Studio</button>
+            <button class="badge badge-gold" style="border:none;cursor:pointer">1-Bed</button>
+            <button class="badge badge-success" style="border:none;cursor:pointer">2-Bed</button>
+            <button class="badge badge-violet" style="border:none;cursor:pointer">3-Bed</button>
+          </div>
+        </div>
+        
+        <div class="card" style="padding:20px;background:var(--gold-soft);border:none">
+          <h4 style="margin:0 0 8px;font-size:14px;font-weight:700">Verified Landlords</h4>
+          <p style="font-size:12px;color:#6B4E1D;margin:0 0 12px">Browse properties from trusted, verified landlords.</p>
+          <div style="display:flex;gap:8px;align-items:center;font-size:12px;color:#6B4E1D"><i data-lucide="check-circle" style="width:14px;height:14px"></i>2,400+ verified</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer style="padding:24px 28px;text-align:center;color:var(--ink-soft);font-size:13px;border-top:1px solid var(--line);background:white">© 2026 MyRoomie — Your trusted rental platform</footer>
+</body>
+</html>
