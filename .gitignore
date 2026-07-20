@@ -1,3 +1,15 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# Log files
+*.log
+server.log
+
+# macOS files
+.DS_Store
 .DS_Store
 # Node folders
 /node/node_modules/
