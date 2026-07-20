@@ -1,63 +1,113 @@
-# MyRoomie
+🏡 MyRoomie
 
-Roommate matching + property rentals + verified landlord portal, split into clean, separated folders and wired together with a tiny Node server.
 
-## Folder structure
+Connecting Landlords with Quality Tenants, Effortlessly
 
-```
-myroomie-project/
-├── html/
-│   └── index.html        ← single entry point, links css/ and js/
-├── css/
-│   └── styles.css        ← design tokens, fonts, every component style
-├── js/
-│   ├── data.js            ← mock data (properties, roommates, landlords…)
-│   ├── components.js      ← reusable HTML builders (seal, badges, thumbnails)
-│   ├── state.js            ← central app state + render loop
-│   ├── renter.js            ← renter mobile app (9 screens)
-│   ├── landlord.js          ← landlord dashboard (8 tabs)
-│   ├── admin.js              ← admin console (8 tabs)
-│   └── app.js                 ← entry point, wires clicks → state → render
-└── node/
-    ├── server.js          ← Express static server
-    └── package.json
-```
+A modern rental marketplace designed to simplify property discovery, tenant acquisition, and shared living.
 
-Each layer only knows about its own job: `css/` never contains markup, `js/`
-never contains styling, and `html/` is just the shell that links the other
-two. `data.js`, `state.js` and `components.js` are shared by all three app
-areas (renter / landlord / admin) so there's a single source of truth.
 
-## Why a Node server is needed
 
-`js/app.js` uses native ES module `import`/`export` syntax across files.
-Browsers block ES modules from loading over `file://`, so you can't just
-double-click `html/index.html`. The Express server in `node/` serves
-`/html`, `/css` and `/js` as siblings on `http://localhost:3000` so the
-absolute links in `index.html` (`/css/styles.css`, `/js/app.js`) resolve
-correctly and modules can `import` each other normally.
+Overview
 
-## Run it
+MyRoomie is a modern property rental platform that connects landlords with verified tenants, making it easier to list, discover, and rent properties with confidence.
 
-```bash
-cd node
-npm install
-npm start
-```
+Beyond property rentals, MyRoomie also helps individuals find compatible roommates, making shared living more accessible, affordable, and convenient.
 
-Then open **http://localhost:3000**.
+⸻
 
-## What's inside
+Key Features
 
-- **Renter App** — splash → welcome → account type → home (search, categories,
-  featured properties, roommates, verified landlords) → property detail →
-  roommate detail → live chat → inspection booking → saved, all in a phone frame.
-- **Landlord Portal** — dashboard stats, property grid (delete works), tenant
-  request approve/reject, a working "Add Property" form that publishes real
-  listings, analytics, payments, verification status.
-- **Admin Console** — platform overview, an interactive verification queue
-  (approve/reject moves listings between tabs with a full document checklist),
-  users, landlords, properties, reports, analytics, settings.
+🏘️ For Landlords
 
-Everything is driven by one in-memory state object (`js/state.js`) and a
-single delegated click handler in `js/app.js` — no framework, no build step.
+* Create and manage property listings
+* Upload high-quality property images
+* Manage rental availability
+* Receive and review tenant inquiries
+* Communicate directly with prospective tenants
+* Manage multiple properties from one dashboard
+
+🔑 For Tenants
+
+* Browse verified rental listings
+* Search using location, price, and property type
+* Save favourite properties
+* Contact landlords instantly
+* Track enquiries and applications
+
+🤝 Roommate Matching
+
+* Create roommate profiles
+* Discover compatible roommates
+* Connect through secure messaging
+* Find shared accommodation opportunities
+
+⸻
+
+Technology Stack
+
+Category	Technologies
+Backend	Node.js, Express.js
+Database	MongoDB, Mongoose
+Authentication	JWT
+File Storage	Cloudinary
+Real-Time Communication	Socket.IO
+API	RESTful API
+
+⸻
+
+Project Structure
+
+myroomie/
+│
+├── config/
+├── controllers/
+├── middleware/
+├── models/
+├── routes/
+├── services/
+├── utils/
+├── uploads/
+├── public/
+│
+├── app.js
+├── server.js
+├── package.json
+└── README.md
+
+
+
+Security
+
+* JWT Authentication
+* Password Hashing
+* Protected API Routes
+* Request Validation
+* Secure Environment Variables
+* Image Upload Validation
+
+⸻
+
+Roadmap
+
+* Property Verification System
+* Tenant Verification
+* Rental Applications
+* Online Rent Payments
+* Property Reviews & Ratings
+* AI Property Recommendations
+* Push Notifications
+* Mobile Applications (Android & iOS)
+
+⸻
+
+
+License
+
+This project is licensed under the MIT License.
+
+⸻
+
+
+MyRoomie
+
+Making property rentals simpler, smarter, and more connected.
