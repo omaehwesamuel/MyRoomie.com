@@ -1,0 +1,13 @@
+{
+  "name": "myroomie-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node node/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.4"
+  }
+}
