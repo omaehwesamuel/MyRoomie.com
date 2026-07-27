@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node node/server.js",
-    "dev": "cd frontend && npm run dev --"
-  },
-  "dependencies": {
-    "dotenv": "^17.4.2",
-    "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.7.4"
-  }
+  "start": "node node/server.js",
+  "dev": "cd frontend && npm run dev"
+},
+"dependencies": {
+  "dotenv": "^17.4.2",
+  "jsonwebtoken": "^9.0.3",
+  "mongoose": "^9.7.4"
+ }
 }
