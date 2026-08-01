@@ -1,4 +1,9 @@
 {
   "/_not-found/page": "app/_not-found/page.js",
+  "/chat/page": "app/chat/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/home/page": "app/home/page.js",
+  "/landlord/page": "app/landlord/page.js",
+  "/property/page": "app/property/page.js",
   "/page": "app/page.js"
 }
